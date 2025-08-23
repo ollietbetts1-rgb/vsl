@@ -1,0 +1,382 @@
+/* Oracle Boxing VSL Custom Styles */
+
+:root {
+  --oracle-red: #8b0000;
+  --oracle-gold: #ffd700;
+  --oracle-dark: #1a1a1a;
+  --oracle-brown: #2d1810;
+  --oracle-white: #ffffff;
+  --oracle-grey: #666666;
+}
+
+/* Override Reveal.js defaults */
+.reveal {
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", system-ui, sans-serif;
+  font-size: 32px;
+  font-weight: normal;
+  color: var(--oracle-white);
+}
+
+/* Force proper centering */
+.reveal .slides {
+  text-align: center !important;
+  left: 50% !important;
+  top: 50% !important;
+  transform: translate(-50%, -50%) !important;
+  width: 100% !important;
+  height: 100% !important;
+}
+
+/* Main Title Styling */
+.main-title {
+  font-size: 2.2em !important;
+  font-weight: bold;
+  color: var(--oracle-gold);
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.8);
+  margin-bottom: 0.3em;
+  line-height: 1.1;
+  text-align: center !important;
+  width: 100% !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+}
+
+.subtitle {
+  font-size: 1.1em;
+  color: var(--oracle-white);
+  margin-top: 0.5em;
+  font-style: italic;
+  text-align: center !important;
+  width: 100% !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+  line-height: 1.3;
+}
+
+/* Hook Text */
+.hook-text {
+  font-size: 1.5em !important;
+  font-weight: bold;
+  color: var(--oracle-gold);
+  text-align: center;
+  line-height: 1.4;
+  padding: 0 1em;
+}
+
+/* Reality List */
+.reality-list {
+  text-align: left;
+  font-size: 1.0em;
+  line-height: 1.6;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.reality-list li {
+  margin: 0.8em 0;
+  padding-left: 1em;
+}
+
+/* Credibility Text */
+.credibility-text {
+  font-size: 1.0em;
+  line-height: 1.6;
+  max-width: 800px;
+  margin: 0 auto;
+  font-style: italic;
+  text-align: center;
+}
+
+/* Promise Text */
+.promise-text {
+  font-size: 1.1em;
+  font-weight: bold;
+  color: var(--oracle-gold);
+  line-height: 1.5;
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+/* Categories Grid */
+.categories-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2em;
+  margin: 2em 0;
+  max-width: 1000px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.category-item {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 1.5em;
+  border-radius: 10px;
+  text-align: center;
+  border: 2px solid var(--oracle-gold);
+}
+
+.category-item h4 {
+  color: var(--oracle-gold);
+  font-size: 1.0em;
+  margin-bottom: 0.5em;
+  font-weight: bold;
+}
+
+.category-item p {
+  font-size: 0.8em;
+  color: var(--oracle-white);
+  line-height: 1.4;
+}
+
+/* Methods List */
+.methods-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+  max-width: 600px;
+  margin: 2em auto;
+}
+
+.method {
+  background: var(--oracle-red);
+  padding: 1em 2em;
+  border-radius: 8px;
+  text-align: center;
+  font-size: 1.0em;
+  font-weight: bold;
+  color: var(--oracle-white);
+  border: 2px solid var(--oracle-gold);
+}
+
+.ascending-note {
+  font-style: italic;
+  color: var(--oracle-gold);
+  margin-top: 2em;
+  font-size: 1.0em;
+  text-align: center;
+}
+
+/* Method Reality */
+.method-reality {
+  font-size: 1.0em;
+  color: var(--oracle-gold);
+  font-style: italic;
+  margin-bottom: 2em;
+  line-height: 1.5;
+  text-align: center;
+}
+
+/* Scorecard */
+.scorecard {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.8em;
+  max-width: 800px;
+  margin: 2em auto;
+  text-align: left;
+}
+
+.score-item {
+  padding: 1em 1.5em;
+  border-radius: 8px;
+  font-size: 0.9em;
+  font-weight: bold;
+  border-left: 6px solid;
+}
+
+.score-item.red {
+  background: rgba(139, 0, 0, 0.3);
+  border-left-color: #ff4444;
+  color: #ffcccc;
+}
+
+.score-item.orange {
+  background: rgba(255, 165, 0, 0.3);
+  border-left-color: #ffa500;
+  color: #ffe4b3;
+}
+
+.score-item.green {
+  background: rgba(0, 128, 0, 0.3);
+  border-left-color: #44ff44;
+  color: #ccffcc;
+}
+
+/* Winner Text */
+.winner-text {
+  font-size: 1.2em;
+  font-weight: bold;
+  color: var(--oracle-gold);
+  line-height: 1.5;
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+/* Proof Placeholders */
+.proof-placeholder {
+  background: rgba(255, 255, 255, 0.1);
+  border: 2px dashed var(--oracle-gold);
+  padding: 3em 2em;
+  margin: 2em auto;
+  border-radius: 10px;
+  color: var(--oracle-gold);
+  font-style: italic;
+  max-width: 600px;
+  text-align: center;
+}
+
+/* Offer Styling */
+.offer-intro {
+  font-size: 1.1em;
+  font-weight: bold;
+  color: var(--oracle-gold);
+  line-height: 1.5;
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+/* Challenge Requirements */
+.challenge-requirements {
+  text-align: left;
+  font-size: 1.0em;
+  line-height: 1.6;
+  max-width: 600px;
+  margin: 2em auto;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 2em;
+  border-radius: 10px;
+  border: 2px solid var(--oracle-gold);
+}
+
+.challenge-requirements li {
+  margin: 0.8em 0;
+  padding-left: 1em;
+  color: var(--oracle-white);
+}
+
+.challenge-promise {
+  font-size: 1.2em;
+  font-weight: bold;
+  color: var(--oracle-gold);
+  margin-top: 2em;
+  text-align: center;
+}
+
+/* Final Reality */
+.final-reality {
+  font-size: 1.1em;
+  font-weight: bold;
+  color: var(--oracle-white);
+  line-height: 1.6;
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+/* CTA Section */
+.cta-section {
+  text-align: center;
+  margin: 2em auto;
+}
+
+.cta-button {
+  background: var(--oracle-red);
+  color: var(--oracle-white);
+  border: 3px solid var(--oracle-gold);
+  padding: 1em 3em;
+  font-size: 1.3em;
+  font-weight: bold;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(139, 0, 0, 0.4);
+}
+
+.cta-button:hover {
+  background: var(--oracle-gold);
+  color: var(--oracle-dark);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(255, 215, 0, 0.4);
+}
+
+.cta-subtext {
+  margin-top: 1em;
+  color: var(--oracle-gold);
+  font-style: italic;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .reveal {
+    font-size: 28px;
+  }
+  
+  .main-title {
+    font-size: 2em !important;
+  }
+  
+  .categories-grid {
+    grid-template-columns: 1fr;
+    gap: 1em;
+  }
+  
+  .hook-text {
+    font-size: 1.4em !important;
+    padding: 0 0.5em;
+  }
+  
+  .method {
+    font-size: 1em;
+    padding: 0.8em 1.5em;
+  }
+  
+  .scorecard {
+    margin: 1em auto;
+  }
+  
+  .score-item {
+    font-size: 0.9em;
+    padding: 0.8em 1em;
+  }
+}
+
+/* Custom slide backgrounds */
+.reveal .slides section[data-background-color="#8b0000"] {
+  color: var(--oracle-white);
+}
+
+.reveal .slides section[data-background-color="#2d1810"] {
+  color: var(--oracle-white);
+}
+
+.reveal .slides section[data-background-color="#1a1a1a"] {
+  color: var(--oracle-white);
+}
+
+/* Smooth transitions */
+.reveal .slides section {
+  padding: 3em 2em;
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: center !important;
+  align-items: center !important;
+  text-align: center !important;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+/* Ensure all content is centered */
+.reveal .slides section h1,
+.reveal .slides section h2,
+.reveal .slides section h3,
+.reveal .slides section h4 {
+  text-align: center !important;
+}
+
+.reveal .slides section p {
+  text-align: center !important;
+}

@@ -1,0 +1,59 @@
+<svg width="1920" height="1080" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#333333" />
+      <stop offset="100%" stop-color="#000000" />
+    </linearGradient>
+    <filter id="shadow">
+      <feDropShadow dx="2" dy="2" stdDeviation="2" flood-color="#333333"/>
+    </filter>
+  </defs>
+
+  <rect width="100%" height="100%" fill="url(#bgGradient)" />
+
+  <!-- Grid Lines -->
+  <g stroke="#222" stroke-width="1" stroke-dasharray="5,5">
+    <line x1="100" y1="100" x2="1820" y2="100" />
+    <line x1="100" y1="250" x2="1820" y2="250" />
+    <line x1="100" y1="400" x2="1820" y2="400" />
+    <line x1="100" y1="550" x2="1820" y2="550" />
+    <line x1="100" y1="700" x2="1820" y2="700" />
+    <line x1="100" y1="850" x2="1820" y2="850" />
+  </g>
+
+
+  <!-- Title -->
+  <text x="50" y="50" fill="white" font-family="Arial" font-size="36" font-weight="bold">Boxing Learning Methods Effectiveness Comparison</text>
+
+  <!-- Bars -->
+  <g transform="translate(100,100)">
+    <rect x="0" y="800" width="150" height="100" fill="#B22222" filter="url(#shadow)" rx="5" ry="5"/>
+    <text x="75" y="950" fill="white" text-anchor="middle" font-family="Arial" font-size="20">2/10</text>
+    <text x="75" y="80" fill="white" text-anchor="middle" font-family="Arial" font-size="20" filter="url(#blur)">Method A</text>
+
+
+    <rect x="250" y="650" width="150" height="300" fill="#FF8C00" filter="url(#shadow)" rx="5" ry="5"/>
+    <text x="325" y="950" fill="white" text-anchor="middle" font-family="Arial" font-size="20">5/10</text>
+    <text x="325" y="80" fill="white" text-anchor="middle" font-family="Arial" font-size="20" filter="url(#blur)">Method B</text>
+
+
+    <rect x="500" y="550" width="150" height="400" fill="#1976D2" filter="url(#shadow)" rx="5" ry="5"/>
+    <text x="575" y="950" fill="white" text-anchor="middle" font-family="Arial" font-size="20">6/10</text>
+    <text x="575" y="80" fill="white" text-anchor="middle" font-family="Arial" font-size="20" filter="url(#blur)">Method C</text>
+
+
+    <rect x="750" y="100" width="150" height="800" fill="#508549" filter="url(#shadow)" rx="5" ry="5"/>
+    <text x="825" y="950" fill="white" text-anchor="middle" font-family="Arial" font-size="20">9/10</text>
+    <text x="825" y="80" fill="white" text-anchor="middle" font-family="Arial" font-size="20" filter="url(#blur)">Method D</text>
+    <polygon points="825, 0, 775, 30, 875, 30" fill="gold" />
+  </g>
+
+  <!-- Teaser Text -->
+  <text x="100" y="950" fill="gold" font-family="Arial" font-size="30">Which method is the winner?</text>
+
+    <defs>
+    <filter id="blur">
+      <feGaussianBlur stdDeviation="3"/>
+    </filter>
+  </defs>
+</svg>
