@@ -1,10 +1,10 @@
 import React from 'react'
 import ReactDOM from 'react-dom/client'
-import VSL_Fastest_Boxing_2025_Slides from './VSL_Presentation.tsx'
+import VSLPresentation from './VSL_Presentation_Enhanced.tsx'
 import './index.css'
 
 ReactDOM.createRoot(document.getElementById('root')!).render(
   <React.StrictMode>
-    <VSL_Fastest_Boxing_2025_Slides />
+    <VSLPresentation />
   </React.StrictMode>,
 )
