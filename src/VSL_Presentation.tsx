@@ -172,9 +172,6 @@ const slides: Slide[] = [
             </div>
           </div>
           
-          <div className="text-center mt-6 text-zinc-400 text-base font-medium">
-            Which method will be revealed as the <span className="text-yellow-300">winner</span>?
-          </div>
         </div>
       </div>
     ),
@@ -187,7 +184,7 @@ const slides: Slide[] = [
       <div className="space-y-8">
         <div className="text-left">
           <p className="text-white text-xl leading-relaxed mb-8">
-            You're not progressing as fast as you expected, your technique still isn't up to scratch, and you're not getting the feedback that you actually need to improve.
+            If you're not progressing as fast as you expected, your technique still isn't up to scratch, and you're not getting the feedback that you actually need to improve...
           </p>
         </div>
         
@@ -256,7 +253,7 @@ const slides: Slide[] = [
           
           <div className="mt-6 text-center">
             <p className="text-zinc-300 text-base">
-              Sound familiar? You're not alone - this is the #1 reason people quit boxing.
+              You're not alone - this is the #1 reason people quit boxing.
             </p>
           </div>
         </div>
@@ -269,64 +266,66 @@ const slides: Slide[] = [
     title: "",
     content: (
       <SlideWithSteps steps={[
-        // Step 1: Show both photos and first paragraph
+        // Step 1: Show photos and first paragraph
         <div className="space-y-8">
-          <div className="flex justify-center mb-6">
-            <div className="flex shadow-2xl rounded-xl overflow-hidden">
+          <div className="flex justify-center mb-6 gap-4">
+            <div className="shadow-2xl rounded-xl overflow-hidden">
               <img 
-                src="https://media.oracleboxing.com/Website/ob_yg.jpeg" 
-                alt="Oracle Boxing YG"
+                src="https://media.oracleboxing.com/Website/ob_medal.jpg" 
+                alt="Oracle Boxing Medal"
                 crossOrigin="anonymous"
                 referrerPolicy="no-referrer"
                 loading="eager"
-                className="max-h-64 w-auto object-contain"
+                className="h-64 w-auto object-cover"
               />
+            </div>
+            <div className="shadow-2xl rounded-xl overflow-hidden">
               <img 
-                src="https://media.oracleboxing.com/Website/ob_win.png" 
-                alt="Oracle Boxing Win"
+                src="https://media.oracleboxing.com/Website/ob_fight.jpg" 
+                alt="Oracle Boxing Fight"
                 crossOrigin="anonymous"
                 referrerPolicy="no-referrer"
                 loading="eager"
-                className="h-64 w-auto object-cover object-left"
-                style={{ clipPath: 'inset(0 33% 0 0)' }}
+                className="h-64 w-auto object-cover"
               />
             </div>
           </div>
           
           <div className="text-left">
             <p className="text-white text-xl leading-relaxed">
-              I know this because I've felt exactly what you're feeling. I wanted to accelerate my progress faster than traditional methods allowed, so I've spent my entire boxing journey analyzing what actually works.
+              ...then I know how you're feeling. Feeling behind the curve myself I've always wanted to accelerate my progress as fast as possible so I've spent my entire boxing journey analyzing what actually works and from doing so have managed to go from novice fights to top amateur competitions in just a couple years.
             </p>
           </div>
         </div>,
         
-        // Step 2: Show both photos and first two paragraphs
+        // Step 2: Show photos and first two paragraphs
         <div className="space-y-8">
-          <div className="flex justify-center mb-6">
-            <div className="flex shadow-2xl rounded-xl overflow-hidden">
+          <div className="flex justify-center mb-6 gap-4">
+            <div className="shadow-2xl rounded-xl overflow-hidden">
               <img 
-                src="https://media.oracleboxing.com/Website/ob_yg.jpeg" 
-                alt="Oracle Boxing YG"
+                src="https://media.oracleboxing.com/Website/ob_medal.jpg" 
+                alt="Oracle Boxing Medal"
                 crossOrigin="anonymous"
                 referrerPolicy="no-referrer"
                 loading="eager"
-                className="max-h-64 w-auto object-contain"
+                className="h-64 w-auto object-cover"
               />
+            </div>
+            <div className="shadow-2xl rounded-xl overflow-hidden">
               <img 
-                src="https://media.oracleboxing.com/Website/ob_win.png" 
-                alt="Oracle Boxing Win"
+                src="https://media.oracleboxing.com/Website/ob_fight.jpg" 
+                alt="Oracle Boxing Fight"
                 crossOrigin="anonymous"
                 referrerPolicy="no-referrer"
                 loading="eager"
-                className="h-64 w-auto object-cover object-left"
-                style={{ clipPath: 'inset(0 33% 0 0)' }}
+                className="h-64 w-auto object-cover"
               />
             </div>
           </div>
           
           <div className="text-left space-y-8">
             <p className="text-white text-xl leading-relaxed">
-              I know this because I've felt exactly what you're feeling. I wanted to accelerate my progress faster than traditional methods allowed, so I've spent my entire boxing journey analyzing what actually works.
+              ...then I know how you're feeling. Feeling behind the curve myself I've always wanted to accelerate my progress as fast as possible so I've spent my entire boxing journey analyzing what actually works and from doing so have managed to go from novice fights to top amateur competitions in just a couple years.
             </p>
             
             <p className="text-white text-xl leading-relaxed">
@@ -335,33 +334,34 @@ const slides: Slide[] = [
           </div>
         </div>,
         
-        // Step 3: Show all three paragraphs with the images
+        // Step 3: Show all three paragraphs with photos
         <div className="space-y-8">
-          <div className="flex justify-center mb-6">
-            <div className="flex shadow-2xl rounded-xl overflow-hidden">
+          <div className="flex justify-center mb-6 gap-4">
+            <div className="shadow-2xl rounded-xl overflow-hidden">
               <img 
-                src="https://media.oracleboxing.com/Website/ob_yg.jpeg" 
-                alt="Oracle Boxing YG"
+                src="https://media.oracleboxing.com/Website/ob_medal.jpg" 
+                alt="Oracle Boxing Medal"
                 crossOrigin="anonymous"
                 referrerPolicy="no-referrer"
                 loading="eager"
-                className="max-h-64 w-auto object-contain"
+                className="h-64 w-auto object-cover"
               />
+            </div>
+            <div className="shadow-2xl rounded-xl overflow-hidden">
               <img 
-                src="https://media.oracleboxing.com/Website/ob_win.png" 
-                alt="Oracle Boxing Win"
+                src="https://media.oracleboxing.com/Website/ob_fight.jpg" 
+                alt="Oracle Boxing Fight"
                 crossOrigin="anonymous"
                 referrerPolicy="no-referrer"
                 loading="eager"
-                className="h-64 w-auto object-cover object-left"
-                style={{ clipPath: 'inset(0 33% 0 0)' }}
+                className="h-64 w-auto object-cover"
               />
             </div>
           </div>
           
           <div className="text-left space-y-8">
             <p className="text-white text-xl leading-relaxed">
-              I know this because I've felt exactly what you're feeling. I wanted to accelerate my progress faster than traditional methods allowed, so I've spent my entire boxing journey analyzing what actually works.
+              ...then I know how you're feeling. Feeling behind the curve myself I've always wanted to accelerate my progress as fast as possible so I've spent my entire boxing journey analyzing what actually works and from doing so have managed to go from novice fights to top amateur competitions in just a couple years.
             </p>
             
             <p className="text-white text-xl leading-relaxed">
@@ -444,7 +444,7 @@ const slides: Slide[] = [
           </div>
         </div>,
         
-        // Step 2: Category 1 - Feedback
+        // Step 2: Category 1 - Sparring Access
         <div className="space-y-8">
           <div className="text-center">
             <h1 className="text-3xl md:text-5xl font-bold text-white leading-tight mb-8">
@@ -453,12 +453,12 @@ const slides: Slide[] = [
           </div>
           
           <div className="text-left">
-            <h3 className="text-white font-bold text-2xl mb-4">Category 1: Feedback</h3>
-            <p className="text-white text-xl leading-relaxed">How quickly and accurately you get corrected when you're doing something wrong. This is the most important factor — you can't improve what you can't see.</p>
+            <h3 className="text-white font-bold text-2xl mb-4">Category 1: Sparring Access</h3>
+            <p className="text-white text-xl leading-relaxed">Can you test what you're learning under pressure? But more importantly - and this is crucial - are you actually prepared when you do? Your body's natural tendencies to box are completely wrong, and if you keep sparring with those natural tendencies, you won't be able to get out of those bad habits. This is extremely common in gyms that don't have the other categories sorted - they throw you in unprepared and you actually get worse.</p>
           </div>
         </div>,
         
-        // Step 3: Category 2 - Time Invested
+        // Step 3: Category 2 - Feedback
         <div className="space-y-8">
           <div className="text-center">
             <h1 className="text-3xl md:text-5xl font-bold text-white leading-tight mb-8">
@@ -468,16 +468,36 @@ const slides: Slide[] = [
           
           <div className="text-left space-y-6">
             <div>
-              <p className="text-gray-400 text-lg">Category 1: Feedback</p>
+              <p className="text-gray-400 text-lg">Category 1: Sparring Access</p>
             </div>
             <div>
-              <h3 className="text-white font-bold text-2xl mb-4">Category 2: Time Invested</h3>
+              <h3 className="text-white font-bold text-2xl mb-4">Category 2: Feedback</h3>
+              <p className="text-white text-xl leading-relaxed">How quickly and accurately you get corrected when you're doing something wrong. This is the most important factor — you can't improve what you can't see.</p>
+            </div>
+          </div>
+        </div>,
+        
+        // Step 4: Category 3 - Time Invested
+        <div className="space-y-8">
+          <div className="text-center">
+            <h1 className="text-3xl md:text-5xl font-bold text-white leading-tight mb-8">
+              My <span className="bg-yellow-300 text-black px-1 py-0.5 rounded">Scientific Scorecard</span> Method
+            </h1>
+          </div>
+          
+          <div className="text-left space-y-6">
+            <div>
+              <p className="text-gray-400 text-lg">Category 1: Sparring Access</p>
+              <p className="text-gray-400 text-lg">Category 2: Feedback</p>
+            </div>
+            <div>
+              <h3 className="text-white font-bold text-2xl mb-4">Category 3: Time Invested</h3>
               <p className="text-white text-xl leading-relaxed">How much of your time gets wasted vs. how much actually contributes to improvement. The more efficient, the more you can invest and exponentially improve faster.</p>
             </div>
           </div>
         </div>,
         
-        // Step 4: Category 3 - Price
+        // Step 5: Category 4 - Price
         <div className="space-y-8">
           <div className="text-center">
             <h1 className="text-3xl md:text-5xl font-bold text-white leading-tight mb-8">
@@ -487,17 +507,18 @@ const slides: Slide[] = [
           
           <div className="text-left space-y-6">
             <div>
-              <p className="text-gray-400 text-lg">Category 1: Feedback</p>
-              <p className="text-gray-400 text-lg">Category 2: Time Invested</p>
+              <p className="text-gray-400 text-lg">Category 1: Sparring Access</p>
+              <p className="text-gray-400 text-lg">Category 2: Feedback</p>
+              <p className="text-gray-400 text-lg">Category 3: Time Invested</p>
             </div>
             <div>
-              <h3 className="text-white font-bold text-2xl mb-4">Category 3: Price</h3>
+              <h3 className="text-white font-bold text-2xl mb-4">Category 4: Price</h3>
               <p className="text-white text-xl leading-relaxed">Not just upfront cost, but what you're paying for each bit of progress. Plus the hidden cost of bad habits — paying to learn things you'll have to pay even more to unlearn.</p>
             </div>
           </div>
         </div>,
         
-        // Step 5: Category 4 - Information Quality
+        // Step 6: Category 5 - Information Quality
         <div className="space-y-8">
           <div className="text-center">
             <h1 className="text-3xl md:text-5xl font-bold text-white leading-tight mb-8">
@@ -507,18 +528,19 @@ const slides: Slide[] = [
           
           <div className="text-left space-y-6">
             <div>
-              <p className="text-gray-400 text-lg">Category 1: Feedback</p>
-              <p className="text-gray-400 text-lg">Category 2: Time Invested</p>
-              <p className="text-gray-400 text-lg">Category 3: Price</p>
+              <p className="text-gray-400 text-lg">Category 1: Sparring Access</p>
+              <p className="text-gray-400 text-lg">Category 2: Feedback</p>
+              <p className="text-gray-400 text-lg">Category 3: Time Invested</p>
+              <p className="text-gray-400 text-lg">Category 4: Price</p>
             </div>
             <div>
-              <h3 className="text-white font-bold text-2xl mb-4">Category 4: Information Quality</h3>
+              <h3 className="text-white font-bold text-2xl mb-4">Category 5: Information Quality</h3>
               <p className="text-white text-xl leading-relaxed">Are you learning vague techniques they haven't questioned, or systematic first-principles? Is this opinion-based ("this worked for me") or grounded in biomechanics that actually works? Has this coach thought about what they're teaching from first principles, or are they just repeating what someone repeated to them?</p>
             </div>
           </div>
         </div>,
         
-        // Step 6: Category 5 - Community Quality
+        // Step 7: Category 6 - Community Quality
         <div className="space-y-8">
           <div className="text-center">
             <h1 className="text-3xl md:text-5xl font-bold text-white leading-tight mb-8">
@@ -528,37 +550,15 @@ const slides: Slide[] = [
           
           <div className="text-left space-y-6">
             <div>
-              <p className="text-gray-400 text-lg">Category 1: Feedback</p>
-              <p className="text-gray-400 text-lg">Category 2: Time Invested</p>
-              <p className="text-gray-400 text-lg">Category 3: Price</p>
-              <p className="text-gray-400 text-lg">Category 4: Information Quality</p>
+              <p className="text-gray-400 text-lg">Category 1: Sparring Access</p>
+              <p className="text-gray-400 text-lg">Category 2: Feedback</p>
+              <p className="text-gray-400 text-lg">Category 3: Time Invested</p>
+              <p className="text-gray-400 text-lg">Category 4: Price</p>
+              <p className="text-gray-400 text-lg">Category 5: Information Quality</p>
             </div>
             <div>
-              <h3 className="text-white font-bold text-2xl mb-4">Category 5: Community Quality</h3>
+              <h3 className="text-white font-bold text-2xl mb-4">Category 6: Community Quality</h3>
               <p className="text-white text-xl leading-relaxed">Do you have access to other people who accelerate your learning? But here's the key - if the information quality is wrong, the community becomes an epistemic tribe that reinforces bad knowledge until it becomes gospel. You end up with entire gyms teaching the same flawed approach because they're all reinforcing each other's mistakes.</p>
-            </div>
-          </div>
-        </div>,
-        
-        // Step 7: Category 6 - Sparring Access
-        <div className="space-y-8">
-          <div className="text-center">
-            <h1 className="text-3xl md:text-5xl font-bold text-white leading-tight mb-8">
-              My <span className="bg-yellow-300 text-black px-1 py-0.5 rounded">Scientific Scorecard</span> Method
-            </h1>
-          </div>
-          
-          <div className="text-left space-y-6">
-            <div>
-              <p className="text-gray-400 text-lg">Category 1: Feedback</p>
-              <p className="text-gray-400 text-lg">Category 2: Time Invested</p>
-              <p className="text-gray-400 text-lg">Category 3: Price</p>
-              <p className="text-gray-400 text-lg">Category 4: Information Quality</p>
-              <p className="text-gray-400 text-lg">Category 5: Community Quality</p>
-            </div>
-            <div>
-              <h3 className="text-white font-bold text-2xl mb-4">Category 6: Sparring Access</h3>
-              <p className="text-white text-xl leading-relaxed">Can you test what you're learning under pressure? But more importantly - and this is crucial - are you actually prepared when you do? Your body's natural tendencies to box are completely wrong, and if you keep sparring with those natural tendencies, you won't be able to get out of those bad habits. This is extremely common in gyms that don't have the other categories sorted - they throw you in unprepared and you actually get worse.</p>
             </div>
           </div>
         </div>
@@ -584,12 +584,12 @@ const slides: Slide[] = [
           
           <div className="text-left">
             <p className="text-white text-xl leading-relaxed">
-              Let's start with the most common method. Most people try to learn boxing from YouTube videos. Here's how it scores:
+              Let's start with the most common method. Most beginners try learning from YouTube before they step into the gym. Here's how it scores:
             </p>
           </div>
         </div>,
         
-        // Step 2: Reveal Feedback
+        // Step 2: Reveal Sparring Access
         <div className="space-y-8">
           <div className="text-center">
             <h1 className="text-3xl md:text-5xl font-bold text-white leading-tight mb-8">
@@ -599,14 +599,14 @@ const slides: Slide[] = [
           <div className="bg-gray-900/30 border border-gray-500/30 rounded-xl p-6">
             <div className="space-y-4">
               <div className="text-3xl font-bold text-red-400">
-                Feedback: 🔴 Non-existent
-                <p className="text-xl text-gray-300 mt-2 font-normal">You have absolutely no idea if you're doing anything correctly</p>
+                Sparring Access: 🔴 Disaster
+                <p className="text-xl text-gray-300 mt-2 font-normal">You'll get destroyed because nothing you learned actually works under pressure</p>
               </div>
             </div>
           </div>
         </div>,
         
-        // Step 3: Reveal Time Invested
+        // Step 3: Reveal Feedback
         <div className="space-y-8">
           <div className="text-center">
             <h1 className="text-3xl md:text-5xl font-bold text-white leading-tight mb-8">
@@ -616,17 +616,17 @@ const slides: Slide[] = [
           <div className="bg-gray-900/30 border border-gray-500/30 rounded-xl p-6">
             <div className="space-y-4">
               <div className="text-xl text-gray-400">
-                Feedback: 🔴 Non-existent
+                Sparring Access: 🔴 Disaster
               </div>
               <div className="text-3xl font-bold text-red-400">
-                Time Invested: 🔴 Wasteful
-                <p className="text-xl text-gray-300 mt-2 font-normal">Hours watching random videos with no systematic progression</p>
+                Feedback: 🔴 Non-existent
+                <p className="text-xl text-gray-300 mt-2 font-normal">You have absolutely no idea if you're doing anything correctly</p>
               </div>
             </div>
           </div>
         </div>,
         
-        // Step 4: Reveal Price
+        // Step 4: Reveal Time Invested
         <div className="space-y-8">
           <div className="text-center">
             <h1 className="text-3xl md:text-5xl font-bold text-white leading-tight mb-8">
@@ -635,6 +635,32 @@ const slides: Slide[] = [
           </div>
           <div className="bg-gray-900/30 border border-gray-500/30 rounded-xl p-6">
             <div className="space-y-4">
+              <div className="text-xl text-gray-400">
+                Sparring Access: 🔴 Disaster
+              </div>
+              <div className="text-xl text-gray-400">
+                Feedback: 🔴 Non-existent
+              </div>
+              <div className="text-3xl font-bold text-red-400">
+                Time Invested: 🔴 Wasteful
+                <p className="text-xl text-gray-300 mt-2 font-normal">Hours watching random videos with no systematic progression. A lot of what you think is productive time learning is actually just entertainment</p>
+              </div>
+            </div>
+          </div>
+        </div>,
+        
+        // Step 5: Reveal Price
+        <div className="space-y-8">
+          <div className="text-center">
+            <h1 className="text-3xl md:text-5xl font-bold text-white leading-tight mb-8">
+              Method #1: <span className="bg-yellow-300 text-black px-1 py-0.5 rounded">YouTube Self-Study</span>
+            </h1>
+          </div>
+          <div className="bg-gray-900/30 border border-gray-500/30 rounded-xl p-6">
+            <div className="space-y-4">
+              <div className="text-xl text-gray-400">
+                Sparring Access: 🔴 Disaster
+              </div>
               <div className="text-xl text-gray-400">
                 Feedback: 🔴 Non-existent
               </div>
@@ -649,7 +675,7 @@ const slides: Slide[] = [
           </div>
         </div>,
         
-        // Step 5: Reveal Information Quality
+        // Step 6: Reveal Information Quality
         <div className="space-y-8">
           <div className="text-center">
             <h1 className="text-3xl md:text-5xl font-bold text-white leading-tight mb-8">
@@ -659,6 +685,9 @@ const slides: Slide[] = [
           <div className="bg-gray-900/30 border border-gray-500/30 rounded-xl p-6">
             <div className="space-y-4">
               <div className="text-xl text-gray-400">
+                Sparring Access: 🔴 Disaster
+              </div>
+              <div className="text-xl text-gray-400">
                 Feedback: 🔴 Non-existent
               </div>
               <div className="text-xl text-gray-400">
@@ -667,15 +696,15 @@ const slides: Slide[] = [
               <div className="text-xl text-gray-400">
                 Price: 🟢 Free
               </div>
-              <div className="text-3xl font-bold text-green-400">
-                Information Quality: 🟢 Abundant
-                <p className="text-xl text-gray-300 mt-2 font-normal">There's more boxing information on YouTube than any one person could teach you. Big channels generally have solid first-principles knowledge</p>
+              <div className="text-3xl font-bold text-amber-400">
+                Information Quality: 🟠 Variable
+                <p className="text-xl text-gray-300 mt-2 font-normal">There's an abundance of information that no one person could ever teach you, but there's also lot of contradicting information that can confuse you. Unless you find a good creator, you'll struggle</p>
               </div>
             </div>
           </div>
         </div>,
         
-        // Step 6: Reveal Community Quality
+        // Step 7: Reveal Community Quality
         <div className="space-y-8">
           <div className="text-center">
             <h1 className="text-3xl md:text-5xl font-bold text-white leading-tight mb-8">
@@ -684,6 +713,9 @@ const slides: Slide[] = [
           </div>
           <div className="bg-gray-900/30 border border-gray-500/30 rounded-xl p-6">
             <div className="space-y-4">
+              <div className="text-xl text-gray-400">
+                Sparring Access: 🔴 Disaster
+              </div>
               <div className="text-xl text-gray-400">
                 Feedback: 🔴 Non-existent
               </div>
@@ -694,43 +726,11 @@ const slides: Slide[] = [
                 Price: 🟢 Free
               </div>
               <div className="text-xl text-gray-400">
-                Information Quality: 🟢 Abundant
+                Information Quality: 🟠 Variable
               </div>
               <div className="text-3xl font-bold text-red-400">
                 Community Quality: 🔴 Non-existent
                 <p className="text-xl text-gray-300 mt-2 font-normal">Comment sections and Reddit threads don't count as coaching</p>
-              </div>
-            </div>
-          </div>
-        </div>,
-        
-        // Step 7: Reveal Sparring Access
-        <div className="space-y-8">
-          <div className="text-center">
-            <h1 className="text-3xl md:text-5xl font-bold text-white leading-tight mb-8">
-              Method #1: <span className="bg-yellow-300 text-black px-1 py-0.5 rounded">YouTube Self-Study</span>
-            </h1>
-          </div>
-          <div className="bg-gray-900/30 border border-gray-500/30 rounded-xl p-6">
-            <div className="space-y-4">
-              <div className="text-xl text-gray-400">
-                Feedback: 🔴 Non-existent
-              </div>
-              <div className="text-xl text-gray-400">
-                Time Invested: 🔴 Wasteful
-              </div>
-              <div className="text-xl text-gray-400">
-                Price: 🟢 Free
-              </div>
-              <div className="text-xl text-gray-400">
-                Information Quality: 🟢 Abundant
-              </div>
-              <div className="text-xl text-gray-400">
-                Community Quality: 🔴 Non-existent
-              </div>
-              <div className="text-3xl font-bold text-red-400">
-                Sparring Access: 🔴 Disaster
-                <p className="text-xl text-gray-300 mt-2 font-normal">You'll get destroyed because nothing you learned actually works under pressure</p>
               </div>
             </div>
           </div>
@@ -746,6 +746,9 @@ const slides: Slide[] = [
           <div className="bg-gray-900/30 border border-gray-500/30 rounded-xl p-6">
             <div className="space-y-4">
               <div className="text-xl text-gray-400">
+                Sparring Access: 🔴 Disaster
+              </div>
+              <div className="text-xl text-gray-400">
                 Feedback: 🔴 Non-existent
               </div>
               <div className="text-xl text-gray-400">
@@ -755,13 +758,10 @@ const slides: Slide[] = [
                 Price: 🟢 Free
               </div>
               <div className="text-xl text-gray-400">
-                Information Quality: 🟢 Abundant
+                Information Quality: 🟠 Variable
               </div>
               <div className="text-xl text-gray-400">
                 Community Quality: 🔴 Non-existent
-              </div>
-              <div className="text-xl text-gray-400">
-                Sparring Access: 🔴 Disaster
               </div>
               <div className="mt-6 pt-6 border-t border-gray-600">
                 <div className="text-5xl font-bold text-red-400">
@@ -873,7 +873,7 @@ const slides: Slide[] = [
               </div>
               <div className="text-3xl font-bold text-amber-400">
                 Information Quality: 🟠 Questionable
-                <p className="text-xl text-gray-300 mt-2 font-normal">A lot of modern boxing teachers are actually just PE teachers. They focus on fitness over teaching the actual boxing skill. As Chris Eubank said, boxing coaches nowadays don't know what they're talking about - they don't know how to teach the actual art</p>
+                <p className="text-xl text-gray-300 mt-2 font-normal">As Chris Eubank said, a lot of modern boxing teachers are actually just PE teachers. They focus on fitness over teaching the actual boxing skill. Boxing coaches nowadays don't know what they're talking about - they don't know how to teach the actual art</p>
               </div>
             </div>
           </div>
@@ -1009,7 +1009,7 @@ const slides: Slide[] = [
               <div className="text-3xl font-bold text-amber-400">
                 Feedback: 🟠 Variable
                 <p className="text-xl text-gray-300 mt-2 font-normal"><strong>Best case:</strong> Constant feedback on every combination you throw, immediate corrections.</p>
-                <p className="text-xl text-gray-300 mt-2 font-normal"><strong>Worst case:</strong> Just hold pads without any real feedback - basically an expensive pad workout</p>
+                <p className="text-xl text-gray-300 mt-2 font-normal"><strong>Worst case:</strong> Just hold pads without any real feedback - basically an expensive bag workout</p>
               </div>
             </div>
           </div>
@@ -1029,7 +1029,7 @@ const slides: Slide[] = [
               </div>
               <div className="text-3xl font-bold text-green-400">
                 Time Invested: 🟢 Efficient
-                <p className="text-xl text-gray-300 mt-2 font-normal">Always focused only on you, so this should always be good regardless of the coach</p>
+                <p className="text-xl text-gray-300 mt-2 font-normal">Always focused only on you. It's still dependent on the coach but yes it's pretty efficient as most of the time they should be giving some sort of feedback as long as they're good enough of a coach</p>
               </div>
             </div>
           </div>
@@ -1141,7 +1141,7 @@ const slides: Slide[] = [
               </div>
               <div className="text-3xl font-bold text-red-400">
                 Sparring Access: 🔴 Not authentic
-                <p className="text-xl text-gray-300 mt-2 font-normal">You're only "sparring" with your coach in a controlled environment. It's not real sparring against someone trying to win - more like advanced pad work</p>
+                <p className="text-xl text-gray-300 mt-2 font-normal">Sparring with a coach who's more experienced than you isn't that authentic. If they don't want to spar you they probably can't practice what they preach and therefore are less likely to know what they're talking about - though not all coaches should be sparring as they may be older or have injuries</p>
               </div>
             </div>
           </div>
@@ -1199,13 +1199,13 @@ const slides: Slide[] = [
               Method #4: <span className="bg-yellow-300 text-black px-1 py-0.5 rounded">Online Coaching</span>
             </h1>
             <p className="text-white text-left md:text-xl mb-8">
-              Most people assume boxing must be in-person. They're missing the massive advantages.
+              The new method that's only just emerging in 2025 - never been seen before!
             </p>
           </div>
           
           <div className="text-left">
             <p className="text-white text-xl leading-relaxed mb-8">
-              Video feedback, live coaching calls, community support, and AI assistance. Most people haven't heard of online boxing coaching because they assume boxing has to be physical and in-person.
+              Online coaching is something new that's only just emerging. It works with VFRs (video feedback reviews), live calls, community feedback, comprehensive courses, and call and feedback recordings that you can reference anytime. Most people haven't heard of online boxing coaching because they assume boxing has to be physical and in-person.
             </p>
           </div>
         </div>,
@@ -1319,7 +1319,7 @@ const slides: Slide[] = [
               </div>
               <div className="text-3xl font-bold text-green-400">
                 Community Quality: 🟢 Accelerated learning
-                <p className="text-xl text-gray-300 mt-2 font-normal">Think about your best friendships - they probably formed at university, not primary school. At school, you're stuck with whoever's nearby. At university, you choose from a massive pool based on actual compatibility and shared interests. Online coaching works the same way. Everyone's there because they see the world the same way as you, believe in the same things, want the same things. No bad apples because if you're here, it's because you chose this approach, not because it's just down the road. If the community has the ability to inspire a culture of coaching, it becomes one of the most powerful ways to spread knowledge - every member becomes a coach, knowledge spreads quickly, and beginners get taken care of immediately instead of being ignored</p>
+                <p className="text-xl text-gray-300 mt-2 font-normal">Online coaching has the ability to create a culture of coaching and mentoring as opposed to every boxer having this individuality and ego, only caring for themselves. The ease of it being online means that it's literally no effort for someone to critique or give feedback to other boxers to help them in the community. If the community is built and set up correctly, this culture will make progression in boxing thrive. Everyone becomes a coach, knowledge spreads quickly, and beginners get taken care of immediately instead of being ignored</p>
               </div>
             </div>
           </div>
@@ -1349,9 +1349,9 @@ const slides: Slide[] = [
               <div className="text-xl text-gray-400">
                 Community Quality: 🟢 Accelerated learning
               </div>
-              <div className="text-3xl font-bold text-amber-400">
-                Sparring Access: 🟠 Prepared
-                <p className="text-xl text-gray-300 mt-2 font-normal">You can't spar online, but you arrive at your local gym with proper fundamentals instead of learning bad habits under pressure. Plus, if the community is big enough, you can meet up with other members for sparring - which we actually have</p>
+              <div className="text-3xl font-bold text-red-400">
+                Sparring Access: 🔴 No direct sparring
+                <p className="text-xl text-gray-300 mt-2 font-normal">You can't spar online - that's the elephant in the room. But here's what online coaching does: it gets you properly prepared BEFORE you spar. You arrive at your local gym with proper fundamentals instead of learning bad habits under pressure. Plus, big communities have sparring meet-ups where members can practice together</p>
               </div>
             </div>
           </div>
@@ -1382,7 +1382,7 @@ const slides: Slide[] = [
                 Community Quality: 🟢 Accelerated learning
               </div>
               <div className="text-xl text-gray-400">
-                Sparring Access: 🟠 Prepared
+                Sparring Access: 🔴 No direct sparring
               </div>
               <div className="mt-6 pt-6 border-t border-gray-600">
                 <div className="text-5xl font-bold text-green-400">
